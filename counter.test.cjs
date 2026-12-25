@@ -11,3 +11,7 @@ require('./counter.js');
 elements['#add'].onclick();
 elements['#add'].onclick();
 assert.equal(elements['#count'].textContent, '۲');
+elements['#reset'].onclick();
+assert.equal(elements['#count'].textContent, '۰');
+elements['#add'].onclick();
+assert.equal(elements['#count'].textContent, '۱');

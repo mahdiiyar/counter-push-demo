@@ -7,3 +7,7 @@ document.querySelector('#add').onclick = () => {
   value++;
   render();
 };
+document.querySelector('#reset').onclick = () => {
+  value = 0;
+  render();
+};
